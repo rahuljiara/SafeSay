@@ -1,0 +1,602 @@
+[
+  {
+    "message": "Hi 👋",
+    "time": "10:00 AM",
+    "isSender": true
+  },
+  {
+    "message": "Hello!",
+    "time": "10:03 AM",
+    "isSender": false
+  },
+  {
+    "message": "How are you?",
+    "time": "10:06 AM",
+    "isSender": true
+  },
+  {
+    "message": "I'm doing well. You?",
+    "time": "10:09 AM",
+    "isSender": false
+  },
+  {
+    "message": "Pretty good.",
+    "time": "10:12 AM",
+    "isSender": true
+  },
+  {
+    "message": "Working on SafeSay today.",
+    "time": "10:15 AM",
+    "isSender": false
+  },
+  {
+    "message": "Nice!",
+    "time": "10:18 AM",
+    "isSender": true
+  },
+  {
+    "message": "Just polishing the UI.",
+    "time": "10:21 AM",
+    "isSender": false
+  },
+  {
+    "message": "It looks clean.",
+    "time": "10:24 AM",
+    "isSender": true
+  },
+  {
+    "message": "Thanks!",
+    "time": "10:27 AM",
+    "isSender": false
+  },
+  {
+    "message": "Did you fix the sidebar?",
+    "time": "10:30 AM",
+    "isSender": true
+  },
+  {
+    "message": "Yes.",
+    "time": "10:33 AM",
+    "isSender": false
+  },
+  {
+    "message": "Great.",
+    "time": "10:36 AM",
+    "isSender": true
+  },
+  {
+    "message": "What about chat scrolling?",
+    "time": "10:39 AM",
+    "isSender": false
+  },
+  {
+    "message": "Done.",
+    "time": "10:42 AM",
+    "isSender": true
+  },
+  {
+    "message": "Awesome.",
+    "time": "10:45 AM",
+    "isSender": false
+  },
+  {
+    "message": "Testing everything now.",
+    "time": "10:48 AM",
+    "isSender": true
+  },
+  {
+    "message": "Any bugs?",
+    "time": "10:51 AM",
+    "isSender": false
+  },
+  {
+    "message": "A few minor ones.",
+    "time": "10:54 AM",
+    "isSender": true
+  },
+  {
+    "message": "They'll be fixed soon.",
+    "time": "10:57 AM",
+    "isSender": false
+  },
+  {
+    "message": "Exactly.",
+    "time": "11:00 AM",
+    "isSender": true
+  },
+  {
+    "message": "Coffee break?",
+    "time": "11:03 AM",
+    "isSender": false
+  },
+  {
+    "message": "Definitely ☕",
+    "time": "11:06 AM",
+    "isSender": true
+  },
+  {
+    "message": "Back to coding.",
+    "time": "11:09 AM",
+    "isSender": false
+  },
+  {
+    "message": "Deployment today?",
+    "time": "11:12 AM",
+    "isSender": true
+  },
+  {
+    "message": "Hopefully.",
+    "time": "11:15 AM",
+    "isSender": false
+  },
+  {
+    "message": "Excited!",
+    "time": "11:18 AM",
+    "isSender": true
+  },
+  {
+    "message": "Same here.",
+    "time": "11:21 AM",
+    "isSender": false
+  },
+  {
+    "message": "How's college?",
+    "time": "11:24 AM",
+    "isSender": true
+  },
+  {
+    "message": "Busy.",
+    "time": "11:27 AM",
+    "isSender": false
+  },
+  {
+    "message": "Good luck!",
+    "time": "11:30 AM",
+    "isSender": true
+  },
+  {
+    "message": "Thanks.",
+    "time": "11:33 AM",
+    "isSender": false
+  },
+  {
+    "message": "See you later.",
+    "time": "11:36 AM",
+    "isSender": true
+  },
+  {
+    "message": "See you!",
+    "time": "11:39 AM",
+    "isSender": false
+  },
+  {
+    "message": "Take care.",
+    "time": "11:42 AM",
+    "isSender": true
+  },
+  {
+    "message": "Good night.",
+    "time": "11:45 AM",
+    "isSender": false
+  },
+  {
+    "message": "Good night! 🌙",
+    "time": "11:48 AM",
+    "isSender": true
+  },
+  {
+    "message": "Hi 👋",
+    "time": "11:51 AM",
+    "isSender": false
+  },
+  {
+    "message": "Hello!",
+    "time": "11:54 AM",
+    "isSender": true
+  },
+  {
+    "message": "How are you?",
+    "time": "11:57 AM",
+    "isSender": false
+  },
+  {
+    "message": "I'm doing well. You?",
+    "time": "12:00 PM",
+    "isSender": true
+  },
+  {
+    "message": "Pretty good.",
+    "time": "12:03 PM",
+    "isSender": false
+  },
+  {
+    "message": "Working on SafeSay today.",
+    "time": "12:06 PM",
+    "isSender": true
+  },
+  {
+    "message": "Nice!",
+    "time": "12:09 PM",
+    "isSender": false
+  },
+  {
+    "message": "Just polishing the UI.",
+    "time": "12:12 PM",
+    "isSender": true
+  },
+  {
+    "message": "It looks clean.",
+    "time": "12:15 PM",
+    "isSender": false
+  },
+  {
+    "message": "Thanks!",
+    "time": "12:18 PM",
+    "isSender": true
+  },
+  {
+    "message": "Did you fix the sidebar?",
+    "time": "12:21 PM",
+    "isSender": false
+  },
+  {
+    "message": "Yes.",
+    "time": "12:24 PM",
+    "isSender": true
+  },
+  {
+    "message": "Great.",
+    "time": "12:27 PM",
+    "isSender": false
+  },
+  {
+    "message": "What about chat scrolling?",
+    "time": "12:30 PM",
+    "isSender": true
+  },
+  {
+    "message": "Done.",
+    "time": "12:33 PM",
+    "isSender": false
+  },
+  {
+    "message": "Awesome.",
+    "time": "12:36 PM",
+    "isSender": true
+  },
+  {
+    "message": "Testing everything now.",
+    "time": "12:39 PM",
+    "isSender": false
+  },
+  {
+    "message": "Any bugs?",
+    "time": "12:42 PM",
+    "isSender": true
+  },
+  {
+    "message": "A few minor ones.",
+    "time": "12:45 PM",
+    "isSender": false
+  },
+  {
+    "message": "They'll be fixed soon.",
+    "time": "12:48 PM",
+    "isSender": true
+  },
+  {
+    "message": "Exactly.",
+    "time": "12:51 PM",
+    "isSender": false
+  },
+  {
+    "message": "Coffee break?",
+    "time": "12:54 PM",
+    "isSender": true
+  },
+  {
+    "message": "Definitely ☕",
+    "time": "12:57 PM",
+    "isSender": false
+  },
+  {
+    "message": "Back to coding.",
+    "time": "1:00 PM",
+    "isSender": true
+  },
+  {
+    "message": "Deployment today?",
+    "time": "1:03 PM",
+    "isSender": false
+  },
+  {
+    "message": "Hopefully.",
+    "time": "1:06 PM",
+    "isSender": true
+  },
+  {
+    "message": "Excited!",
+    "time": "1:09 PM",
+    "isSender": false
+  },
+  {
+    "message": "Same here.",
+    "time": "1:12 PM",
+    "isSender": true
+  },
+  {
+    "message": "How's college?",
+    "time": "1:15 PM",
+    "isSender": false
+  },
+  {
+    "message": "Busy.",
+    "time": "1:18 PM",
+    "isSender": true
+  },
+  {
+    "message": "Good luck!",
+    "time": "1:21 PM",
+    "isSender": false
+  },
+  {
+    "message": "Thanks.",
+    "time": "1:24 PM",
+    "isSender": true
+  },
+  {
+    "message": "See you later.",
+    "time": "1:27 PM",
+    "isSender": false
+  },
+  {
+    "message": "See you!",
+    "time": "1:30 PM",
+    "isSender": true
+  },
+  {
+    "message": "Take care.",
+    "time": "1:33 PM",
+    "isSender": false
+  },
+  {
+    "message": "Good night.",
+    "time": "1:36 PM",
+    "isSender": true
+  },
+  {
+    "message": "Good night! 🌙",
+    "time": "1:39 PM",
+    "isSender": false
+  },
+  {
+    "message": "Hi 👋",
+    "time": "1:42 PM",
+    "isSender": true
+  },
+  {
+    "message": "Hello!",
+    "time": "1:45 PM",
+    "isSender": false
+  },
+  {
+    "message": "How are you?",
+    "time": "1:48 PM",
+    "isSender": true
+  },
+  {
+    "message": "I'm doing well. You?",
+    "time": "1:51 PM",
+    "isSender": false
+  },
+  {
+    "message": "Pretty good.",
+    "time": "1:54 PM",
+    "isSender": true
+  },
+  {
+    "message": "Working on SafeSay today.",
+    "time": "1:57 PM",
+    "isSender": false
+  },
+  {
+    "message": "Nice!",
+    "time": "2:00 PM",
+    "isSender": true
+  },
+  {
+    "message": "Just polishing the UI.",
+    "time": "2:03 PM",
+    "isSender": false
+  },
+  {
+    "message": "It looks clean.",
+    "time": "2:06 PM",
+    "isSender": true
+  },
+  {
+    "message": "Thanks!",
+    "time": "2:09 PM",
+    "isSender": false
+  },
+  {
+    "message": "Did you fix the sidebar?",
+    "time": "2:12 PM",
+    "isSender": true
+  },
+  {
+    "message": "Yes.",
+    "time": "2:15 PM",
+    "isSender": false
+  },
+  {
+    "message": "Great.",
+    "time": "2:18 PM",
+    "isSender": true
+  },
+  {
+    "message": "What about chat scrolling?",
+    "time": "2:21 PM",
+    "isSender": false
+  },
+  {
+    "message": "Done.",
+    "time": "2:24 PM",
+    "isSender": true
+  },
+  {
+    "message": "Awesome.",
+    "time": "2:27 PM",
+    "isSender": false
+  },
+  {
+    "message": "Testing everything now.",
+    "time": "2:30 PM",
+    "isSender": true
+  },
+  {
+    "message": "Any bugs?",
+    "time": "2:33 PM",
+    "isSender": false
+  },
+  {
+    "message": "A few minor ones.",
+    "time": "2:36 PM",
+    "isSender": true
+  },
+  {
+    "message": "They'll be fixed soon.",
+    "time": "2:39 PM",
+    "isSender": false
+  },
+  {
+    "message": "Exactly.",
+    "time": "2:42 PM",
+    "isSender": true
+  },
+  {
+    "message": "Coffee break?",
+    "time": "2:45 PM",
+    "isSender": false
+  },
+  {
+    "message": "Definitely ☕",
+    "time": "2:48 PM",
+    "isSender": true
+  },
+  {
+    "message": "Back to coding.",
+    "time": "2:51 PM",
+    "isSender": false
+  },
+  {
+    "message": "Deployment today?",
+    "time": "2:54 PM",
+    "isSender": true
+  },
+  {
+    "message": "Hopefully.",
+    "time": "2:57 PM",
+    "isSender": false
+  },
+  {
+    "message": "Excited!",
+    "time": "3:00 PM",
+    "isSender": true
+  },
+  {
+    "message": "Same here.",
+    "time": "3:03 PM",
+    "isSender": false
+  },
+  {
+    "message": "How's college?",
+    "time": "3:06 PM",
+    "isSender": true
+  },
+  {
+    "message": "Busy.",
+    "time": "3:09 PM",
+    "isSender": false
+  },
+  {
+    "message": "Good luck!",
+    "time": "3:12 PM",
+    "isSender": true
+  },
+  {
+    "message": "Thanks.",
+    "time": "3:15 PM",
+    "isSender": false
+  },
+  {
+    "message": "See you later.",
+    "time": "3:18 PM",
+    "isSender": true
+  },
+  {
+    "message": "See you!",
+    "time": "3:21 PM",
+    "isSender": false
+  },
+  {
+    "message": "Take care.",
+    "time": "3:24 PM",
+    "isSender": true
+  },
+  {
+    "message": "Good night.",
+    "time": "3:27 PM",
+    "isSender": false
+  },
+  {
+    "message": "Good night! 🌙",
+    "time": "3:30 PM",
+    "isSender": true
+  },
+  {
+    "message": "Hi 👋",
+    "time": "3:33 PM",
+    "isSender": false
+  },
+  {
+    "message": "Hello!",
+    "time": "3:36 PM",
+    "isSender": true
+  },
+  {
+    "message": "How are you?",
+    "time": "3:39 PM",
+    "isSender": false
+  },
+  {
+    "message": "I'm doing well. You?",
+    "time": "3:42 PM",
+    "isSender": true
+  },
+  {
+    "message": "Pretty good.",
+    "time": "3:45 PM",
+    "isSender": false
+  },
+  {
+    "message": "Working on SafeSay today.",
+    "time": "3:48 PM",
+    "isSender": true
+  },
+  {
+    "message": "Nice!",
+    "time": "3:51 PM",
+    "isSender": false
+  },
+  {
+    "message": "Just polishing the UI.",
+    "time": "3:54 PM",
+    "isSender": true
+  },
+  {
+    "message": "It looks clean.",
+    "time": "3:57 PM",
+    "isSender": false
+  }
+]

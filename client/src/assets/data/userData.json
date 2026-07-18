@@ -1,0 +1,182 @@
+[
+    {
+        "id": "USR000001",
+        "username": "@ritz",
+        "displayName": "Ritz Spenser",
+        "avatar": "https://i.pravatar.cc/300?img=24",
+        "chat": {
+            "status": "online",
+            "lastSeen": "2025-07-18T20:45:12Z",
+            "lastMessage": "Did you reach home?",
+            "unreadCount": 1,
+            "isPinned": true,
+            "isMuted": false,
+            "isArchived": false
+        }
+    },
+    {
+        "id": "USR000002",
+        "username": "@aarav",
+        "displayName": "Aarav Patel",
+        "avatar": "https://i.pravatar.cc/300?img=12",
+        "chat": {
+            "status": "online",
+            "lastSeen": "2025-07-18T20:12:40Z",
+            "lastMessage": "See you tomorrow!",
+            "unreadCount": 0,
+            "isPinned": false,
+            "isMuted": false,
+            "isArchived": false
+        }
+    },
+    {
+        "id": "USR000003",
+        "username": "@riya",
+        "displayName": "Riya Sharma",
+        "avatar": "https://i.pravatar.cc/300?img=5",
+        "chat": {
+            "status": "online",
+            "lastSeen": "2025-07-18T20:58:03Z",
+            "lastMessage": "Typing...",
+            "unreadCount": 5,
+            "isPinned": false,
+            "isMuted": false,
+            "isArchived": false
+        }
+    },
+    {
+        "id": "USR000004",
+        "username": "@aditya",
+        "displayName": "Aditya Singh",
+        "avatar": "https://i.pravatar.cc/300?img=14",
+        "chat": {
+            "status": "away",
+            "lastSeen": "2025-07-18T19:15:00Z",
+            "lastMessage": "I'll call you later.",
+            "unreadCount": 0,
+            "isPinned": false,
+            "isMuted": false,
+            "isArchived": false
+        }
+    },
+    {
+        "id": "USR000005",
+        "username": "@meera",
+        "displayName": "Meera Joshi",
+        "avatar": "https://i.pravatar.cc/300?img=32",
+        "chat": {
+            "status": "offline",
+            "lastSeen": "2025-07-17T23:50:00Z",
+            "lastMessage": "Good night 🌙",
+            "unreadCount": 0,
+            "isPinned": false,
+            "isMuted": false,
+            "isArchived": false
+        }
+    },
+    {
+        "id": "USR000006",
+        "username": "@kabir",
+        "displayName": "Kabir Khan",
+        "avatar": "https://i.pravatar.cc/300?img=18",
+        "chat": {
+            "status": "busy",
+            "lastSeen": "2025-07-18T16:40:00Z",
+            "lastMessage": "Watching the match.",
+            "unreadCount": 2,
+            "isPinned": false,
+            "isMuted": true,
+            "isArchived": false
+        }
+    },
+    {
+        "id": "USR000007",
+        "username": "@ananya",
+        "displayName": "Ananya Gupta",
+        "avatar": "https://i.pravatar.cc/300?img=47",
+        "chat": {
+            "status": "online",
+            "lastSeen": "2025-07-18T21:01:22Z",
+            "lastMessage": "😂😂😂",
+            "unreadCount": 9,
+            "isPinned": true,
+            "isMuted": false,
+            "isArchived": false
+        }
+    },
+    {
+        "id": "USR000008",
+        "username": "@vivek",
+        "displayName": "Vivek Verma",
+        "avatar": "https://i.pravatar.cc/300?img=60",
+        "chat": {
+            "status": "offline",
+            "lastSeen": "2025-07-16T10:30:00Z",
+            "lastMessage": "Let's plan a trip.",
+            "unreadCount": 0,
+            "isPinned": false,
+            "isMuted": false,
+            "isArchived": true
+        }
+    },
+    {
+        "id": "USR000009",
+        "username": "@isha",
+        "displayName": "Isha Mehta",
+        "avatar": "https://i.pravatar.cc/300?img=24",
+        "chat": {
+            "status": "online",
+            "lastSeen": "2025-07-18T20:10:15Z",
+            "lastMessage": "Where are you?",
+            "unreadCount": 3,
+            "isPinned": false,
+            "isMuted": false,
+            "isArchived": false
+        }
+    },
+    {
+        "id": "USR000010",
+        "username": "@arman",
+        "displayName": "Arman Ali",
+        "avatar": "https://i.pravatar.cc/300?img=70",
+        "chat": {
+            "status": "away",
+            "lastSeen": "2025-07-18T13:05:00Z",
+            "lastMessage": "I'm on my way.",
+            "unreadCount": 1,
+            "isPinned": false,
+            "isMuted": false,
+            "isArchived": false
+        }
+    },
+    {
+        "id": "USR000011",
+        "username": "@sneha",
+        "displayName": "Sneha Kapoor",
+        "avatar": "https://i.pravatar.cc/300?img=49",
+        "chat": {
+            "status": "online",
+            "lastSeen": "2025-07-18T20:59:47Z",
+            "lastMessage": "Typing...",
+            "unreadCount": 7,
+            "isPinned": false,
+            "isMuted": false,
+            "isArchived": false
+        }
+    },
+    {
+        "id": "USR000012",
+        "username": "@yash",
+        "displayName": "Yash Raj",
+        "avatar": "https://i.pravatar.cc/300?img=22",
+        "chat": {
+            "status": "offline",
+            "lastSeen": "2025-07-18T09:20:00Z",
+            "lastMessage": "See you tomorrow!",
+            "unreadCount": 0,
+            "isPinned": false,
+            "isMuted": false,
+            "isArchived": false
+        }
+    }
+]

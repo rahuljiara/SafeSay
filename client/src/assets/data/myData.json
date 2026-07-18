@@ -1,0 +1,52 @@
+{
+    "id": "USR000001",
+    "username": "@rahuljiara",
+    "displayName": "Rahul Ji Ara",
+    "avatar": "https://i.pravatar.cc/300?img=12",
+    "role": "user",
+    "joinedAt": "2024-07-18T14:32:15Z",
+    "chat": {
+        "status": "online",
+        "isTyping": false,
+        "lastSeen": "2025-07-18T14:32:15Z",
+        "notifications": true,
+        "readReceipts": true,
+        "typingIndicator": true,
+        "showOnlineStatus": true,
+        "desktopNotifications": true,
+        "soundNotifications": true
+    },
+    "stats": {
+        "contacts": 248,
+        "groups": 12,
+        "sharedMedia": 432,
+        "starredMessages": 28
+    },
+    "privacy": {
+        "safeMode": true,
+        "hideOnlineStatus": false,
+        "hideReadReceipts": false,
+        "hideTypingIndicator": false,
+        "onlyAllowUserIdContacts": true,
+        "deleteInactiveSessions": true,
+        "autoDeleteDownloadedFiles": false
+    },
+    "notifications": {
+        "desktop": true,
+        "sound": true,
+        "messagePreview": true,
+        "mentionAlerts": true,
+        "groupNotifications": true,
+        "emailNotifications": false
+    },
+    "security": {
+        "sessionTimeout": 15,
+        "twoFactorAuthentication": true,
+        "loginAlerts": true,
+        "activeDevices": 3,
+        "lastPasswordChanged": "2025-05-21"
+    },
+    "account": {
+        "accountStatus": "Active"
+    }
+}
