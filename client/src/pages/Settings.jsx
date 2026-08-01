@@ -1,12 +1,16 @@
-import { Link } from 'react-router-dom'
-import { ArrowLeft } from 'lucide-react'
+import { Link, useNavigate } from 'react-router-dom'
+import { ArrowLeft, ChevronRight } from 'lucide-react'
 import Sidebar from '../components/Sidebar'
 import Box from '../components/layout/Box'
 import myData from "../assets/data/myData.json"
 import routes from '../route/route'
 import SettingItem from '../components/common/SettingItem'
+import { AuthContext } from '../../context/AuthContext'
+import { useContext } from 'react'
 
 const Settings = () => {
+    const { logout } = useContext(AuthContext);
+    const navigate = useNavigate();
     return (
         <div className="flex h-screen bg-[#F8F9FC]">
             <div className="hidden md:block">
@@ -42,55 +46,31 @@ const Settings = () => {
                         </h2>
 
                         <div className="space-y-5">
-                            <div>
-                                <label className="mb-2 block text-sm text-gray-600">
-                                    Display Name
-                                </label>
-                                <input
-                                    type="text"
-                                    placeholder="John Doe"
-                                    className="w-full rounded-2xl border border-gray-200 px-4 py-3 outline-none focus:border-[#5C6BFF]"
-                                    value={myData.displayName}
-                                    readOnly
-                                />
-                            </div>
 
-                            <div>
-                                <label className="mb-2 block text-sm text-gray-600">
-                                    User ID
-                                </label>
+                            <SettingItem
+                                title="Display My Profile Photo"
+                                description="Choose whether other users can view your profile picture."
+                                defaultChecked={true}
+                            />
 
-                                <div className="flex gap-3">
-                                    <input
-                                        type="text"
-                                        value={myData.username}
-                                        readOnly
-                                        className="flex-1 rounded-2xl border border-gray-200 bg-gray-50 px-4 py-3"
-                                    />
+                            <SettingItem
+                                title="Display My Bio"
+                                description="Allow other users to see your bio on your profile."
+                                defaultChecked={true}
+                            />
 
-                                    <button className="rounded-2xl border border-gray-200 px-5 py-3 hover:bg-gray-50">
-                                        Copy
-                                    </button>
-                                </div>
-                                <div className="flex gap-5 pt-6">
-                                    <div>
-                                        <Link
-                                            to={routes.logout}
-                                            className="inline-flex w-36 items-center justify-center rounded-2xl bg-[#EF4444] px-5 py-3 text-sm font-medium text-white shadow-sm transition-all duration-200 ease-in-out hover:bg-[#DC2626] hover:shadow-md"
-                                        >
-                                            Logout
-                                        </Link>
-                                    </div>
-                                    <div>
-                                        <Link
-                                            to="/logout"
-                                            className="inline-flex w-60 items-center justify-center rounded-2xl bg-[#EF4444] px-5 py-3 text-sm font-medium text-white shadow-sm transition-all duration-200 ease-in-out hover:bg-[#DC2626] hover:shadow-md"
-                                        >
-                                            Logout From All Device
-                                        </Link>
-                                    </div>
-                                </div>
-                            </div>
+                            <SettingItem
+                                title="Allow Username Search"
+                                description="Allow people to find your account using your username."
+                                defaultChecked={true}
+                            />
+
+                            <SettingItem
+                                title="Allow SafeSay ID Search"
+                                description="Allow users to search and connect using your permanent SafeSay ID."
+                                defaultChecked={true}
+                            />
+
                         </div>
                     </Box>
 
@@ -102,46 +82,109 @@ const Settings = () => {
 
                         <div className="space-y-5">
 
-                            {/* Safe Mode */}
                             <SettingItem
                                 title="Safe Mode"
-                                description="Automatically clears conversations after 24 hours to reduce long-term data exposure."
+                                description="Automatically remove sensitive traces and apply additional privacy protections."
                                 defaultChecked={true}
                             />
 
-                            {/* Hide Online Status */}
                             <SettingItem
                                 title="Hide Online Status"
-                                description="Your online status and activity are never visible to other users."
+                                description="Hide your online and last active status from everyone."
                                 defaultChecked={true}
                             />
 
-                            {/* Hide Typing Indicator */}
                             <SettingItem
                                 title="Hide Typing Indicator"
-                                description="Prevent others from seeing when you're typing a message."
+                                description="Prevent others from seeing when you're typing."
                                 defaultChecked={true}
                             />
 
-                            {/* Only Allow User ID Contacts */}
                             <SettingItem
-                                title="Only Allow User ID Contacts"
-                                description="Only people who know your SafeSay User ID can start a conversation with you."
+                                title="Hide Read Receipts"
+                                description="Don't notify others when you've read their messages."
                                 defaultChecked={true}
                             />
 
-
-                            {/* Lock Inactive Sessions */}
                             <SettingItem
-                                title="Lock Inactive Sessions"
-                                description="Automatically lock SafeSay after a period of inactivity for additional privacy."
+                                title="Only Allow SafeSay ID Contacts"
+                                description="Only users who know your permanent SafeSay ID can message you."
                                 defaultChecked={true}
                             />
 
-                            {/* Auto Delete Downloaded Files */}
                             <SettingItem
-                                title="Auto Delete Downloaded Files"
-                                description="Automatically remove downloaded media and attachments after a configurable period."
+                                title="Auto Delete Chats"
+                                description="Automatically delete inactive conversations after 15 days."
+                                defaultChecked={true}
+                            />
+
+                        </div>
+                    </Box>
+
+                    {/* Security */}
+                    <Box>
+                        <h2 className="mb-6 text-lg font-semibold text-gray-900">
+                            Security
+                        </h2>
+
+                        <div className="space-y-5">
+
+                            <SettingItem
+                                title="Login Alerts"
+                                description="Receive alerts whenever your account is accessed from a new device."
+                                defaultChecked={true}
+                            />
+
+                            <SettingItem
+                                title="Lock App with PIN"
+                                description="Require a PIN before opening SafeSay."
+                                defaultChecked={false}
+                            />
+
+                            <SettingItem
+                                title="Auto Lock"
+                                description="Automatically lock the app after a period of inactivity."
+                                defaultChecked={false}
+                            />
+
+                            <SettingItem
+                                title="Require PIN Before Sending Messages"
+                                description="Ask for your PIN before sending sensitive messages."
+                                defaultChecked={false}
+                            />
+
+                        </div>
+                    </Box>
+
+                    {/* Chat */}
+                    <Box>
+                        <h2 className="mb-6 text-lg font-semibold text-gray-900">
+                            Chat
+                        </h2>
+
+                        <div className="space-y-5">
+
+                            <SettingItem
+                                title="Enter to Send"
+                                description="Press Enter to send messages."
+                                defaultChecked={true}
+                            />
+
+                            <SettingItem
+                                title="Media Auto Download"
+                                description="Automatically download received images and files."
+                                defaultChecked={false}
+                            />
+
+                            <SettingItem
+                                title="Compress Images Before Upload"
+                                description="Reduce image size before sending to save bandwidth."
+                                defaultChecked={true}
+                            />
+
+                            <SettingItem
+                                title="Link Preview"
+                                description="Display previews for supported links."
                                 defaultChecked={true}
                             />
 
@@ -155,45 +198,157 @@ const Settings = () => {
                         </h2>
 
                         <div className="space-y-5">
+
                             <SettingItem
                                 title="Desktop Notifications"
-                                description="Receive notifications on your desktop when you get new messages, even if SafeSay is in the background."
+                                description="Receive notifications while using SafeSay on desktop."
                                 defaultChecked={true}
                             />
 
                             <SettingItem
                                 title="Push Notifications"
-                                description="Receive push notifications on your mobile device when you get new messages."
+                                description="Receive notifications even when the app is closed."
                                 defaultChecked={true}
                             />
 
                             <SettingItem
                                 title="Sound"
-                                description="Play sound when receiving notification."
+                                description="Play a notification sound for new messages."
+                                defaultChecked={true}
+                            />
+
+                            <SettingItem
+                                title="Message Preview"
+                                description="Show message content inside notifications."
+                                defaultChecked={false}
+                            />
+
+                        </div>
+                    </Box>
+
+                    {/* Appearance */}
+                    <Box>
+                        <h2 className="mb-6 text-lg font-semibold text-gray-900">
+                            Appearance
+                        </h2>
+
+                        <div className="space-y-5">
+
+                            <SettingItem
+                                title="Dark Mode"
+                                description="Use the dark theme throughout the application."
+                                defaultChecked={false}
+                            />
+
+                            <SettingItem
+                                title="Compact Layout"
+                                description="Reduce spacing to display more content on screen."
+                                defaultChecked={false}
+                            />
+
+                            <SettingItem
+                                title="Animations"
+                                description="Enable smooth transitions and interface animations."
                                 defaultChecked={true}
                             />
 
                         </div>
                     </Box>
 
-                    {/* Security */}
+                    {/* Storage & Data */}
                     <Box>
                         <h2 className="mb-6 text-lg font-semibold text-gray-900">
-                            Security
+                            Storage & Data
                         </h2>
 
-                        <div className="flex flex-col gap-3">
+                        <div className="space-y-5">
 
-                            <Link to={routes.changePassword} className="rounded-2xl border border-gray-200 px-5 py-3 text-left hover:bg-gray-50">
-                                Change Password
-                            </Link>
+                            <SettingItem
+                                title="Save Media"
+                                description="Store received images and files locally."
+                                defaultChecked={true}
+                            />
 
-                            <Link to={routes.deleteAllConversations} className="rounded-2xl border border-gray-200 px-5 py-3 text-left hover:bg-gray-50">
-                                Delete All Conversations
-                            </Link>
+                            <SettingItem
+                                title="Auto Delete Cached Media"
+                                description="Automatically remove cached media after 30 days."
+                                defaultChecked={true}
+                            />
+
+                            <SettingItem
+                                title="Reduce Data Usage"
+                                description="Compress uploads to reduce mobile and internet data usage."
+                                defaultChecked={false}
+                            />
 
                         </div>
                     </Box>
+
+                    {/* Danger Zone */}
+                    <Box>
+                        <h2 className="mb-6 text-lg font-semibold text-red-600">
+                            Danger Zone
+                        </h2>
+
+                        <div className="space-y-3">
+
+                            {/* Delete All Chats */}
+                            <button
+                                onClick={() => navigate(routes.deleteAllChats)}
+                                className="flex w-full items-center justify-between rounded-xl border border-red-100 bg-red-50 px-5 py-4 text-left transition hover:border-red-200 hover:bg-red-100"
+                            >
+                                <div>
+                                    <h3 className="font-medium text-red-700">
+                                        Delete All Chats
+                                    </h3>
+
+                                    <p className="mt-1 text-sm text-red-500">
+                                        Permanently remove every conversation from your account.
+                                    </p>
+                                </div>
+
+                                <ChevronRight size={20} className="text-red-400" />
+                            </button>
+
+                            {/* Delete Account */}
+                            <button
+                                onClick={() => navigate(routes.deleteConfirmation)}
+                                className="flex w-full items-center justify-between rounded-xl border border-red-100 bg-red-50 px-5 py-4 text-left transition hover:border-red-200 hover:bg-red-100"
+                            >
+                                <div>
+                                    <h3 className="font-medium text-red-700">
+                                        Delete Account
+                                    </h3>
+
+                                    <p className="mt-1 text-sm text-red-500">
+                                        Permanently delete your SafeSay account and all associated data.
+                                    </p>
+                                </div>
+
+                                <ChevronRight size={20} className="text-red-400" />
+                            </button>
+
+                            {/* Logout All Devices */}
+                            <button
+                                onClick={() => navigate(routes.logout)}
+                                className="flex w-full items-center justify-between rounded-xl border border-orange-100 bg-orange-50 px-5 py-4 text-left transition hover:border-orange-200 hover:bg-orange-100"
+                            >
+                                <div>
+                                    <h3 className="font-medium text-orange-700">
+                                        Logout from All Devices
+                                    </h3>
+
+                                    <p className="mt-1 text-sm text-orange-500">
+                                        Sign out of SafeSay on every device currently connected.
+                                    </p>
+                                </div>
+
+                                <ChevronRight size={20} className="text-orange-400" />
+                            </button>
+
+                        </div>
+                    </Box>
+
                 </div>
             </div>
         </div>

@@ -1,7 +1,8 @@
-import { useState } from "react";
+import { useContext, useState } from "react";
 import { Link } from "react-router-dom";
 import logo from "../../assets/img/logo.png";
 import routes from "../../route/route";
+import { AuthContext } from "../../../context/AuthContext";
 
 const Login = () => {
     const [formData, setFormData] = useState({
@@ -14,8 +15,12 @@ const Login = () => {
         msg: [],
     });
 
+    const { login } = useContext(AuthContext);
+
     const loginHandler = (e) => {
         e.preventDefault();
+
+
 
         const errors = [];
 
@@ -35,6 +40,8 @@ const Login = () => {
             return;
         }
 
+        login('login', formData)
+
         setFormError({
             isError: false,
             msg: [],
@@ -44,6 +51,8 @@ const Login = () => {
             username: "",
             password: "",
         });
+
+
     };
 
     return (

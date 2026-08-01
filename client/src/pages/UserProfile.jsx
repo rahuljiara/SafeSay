@@ -3,12 +3,18 @@ import Box from '../components/layout/Box'
 import Sidebar from '../components/Sidebar'
 import Avatar from '../components/common/Avatar'
 import formatLastSeen from '../utils/formatLastSeen'
-import userData from '../assets/data/userData.json'
 import BackToHomeBtn from '../components/common/BackToHomeBtn'
+import { ChatContext } from "../../context/ChatContext";
+import { useContext } from "react";
+import { AuthContext } from '../../context/AuthContext'
 
 const UserProfile = () => {
     const username = useParams();
-    const user = userData.find(user => user.username === username.username);
+    const { users } = useContext(ChatContext);
+    const { onlineUser } = useContext(AuthContext);
+
+    const user = users.find(user => user.username === username.username);
+
     return (
         <div className="flex h-screen overflow-hidden bg-[#F8F9FC]">
             <div className="hidden md:block">
@@ -29,7 +35,7 @@ const UserProfile = () => {
                     <Box>
                         <div className="flex flex-col items-center text-center">
                             <div className="flex h-30 w-30 items-center justify-center rounded-full bg-[#EEF1FF]">
-                                <Avatar src={user.avatar}
+                                <Avatar src={user.profilePic}
                                     size="w-30 h-30" />
                             </div>
 
@@ -44,14 +50,14 @@ const UserProfile = () => {
                             </div>
 
                             <span
-                                className={`mt-5 rounded-full px-4 py-2 text-xs font-medium ${user.chat.status === "online"
+                                className={`mt-5 rounded-full px-4 py-2 text-xs font-medium ${onlineUser?.includes(user._id)
                                     ? "bg-green-100 text-green-700"
                                     : "bg-gray-100 text-gray-600"
                                     }`}
                             >
-                                {user.chat.status === "online"
+                                {onlineUser?.includes(user._id)
                                     ? "Online"
-                                    : `Last seen ${formatLastSeen(user.chat.lastSeen)}`}
+                                    : `Last seen...`}
                             </span>
 
                             <Link

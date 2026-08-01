@@ -1,7 +1,8 @@
-import React, { useState } from 'react'
+import React, { useState, useContext } from 'react'
 import logo from '../../assets/img/logo.png'
 import { Link } from 'react-router-dom'
 import routes from '../../route/route'
+import { AuthContext } from "../../../context/AuthContext";
 
 const Signup = () => {
     const [formData, setFormData] = useState({
@@ -15,6 +16,9 @@ const Signup = () => {
         isError: false,
         msg: []
     });
+
+    const { login } = useContext(AuthContext);
+
     // Matching password
     const isPasswordMatched = () => {
         return formData.password === formData.confirmPassword
@@ -50,6 +54,9 @@ const Signup = () => {
             return;
         }
 
+        login('signup', formData);
+
+
         setFormError({
             isError: false,
             msg: []
@@ -61,7 +68,6 @@ const Signup = () => {
             password: "",
             confirmPassword: ""
         })
-
     };
     return (
 

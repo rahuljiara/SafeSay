@@ -2,9 +2,9 @@ import { Link } from "react-router-dom";
 import Avatar from "../common/Avatar";
 import BackToHomeBtn from "../common/BackToHomeBtn";
 
-const ChatHeader = ({ selectedUser }) => {
+const ChatHeader = ({ selectedUser, onlineUser }) => {
     return (
-        <header className="flex items-center justify-between border-b border-gray-200 bg-white p-4 md:p-6">
+        <header className="flex items-center justify-between border-b border-gray-200 bg-white p-3 md:p-4">
 
             {/* User */}
             <Link
@@ -13,14 +13,14 @@ const ChatHeader = ({ selectedUser }) => {
             >
                 <div className="relative shrink-0">
                     <Avatar
-                        src={selectedUser.avatar}
+                        src={selectedUser.profilePic}
                         size="w-12 h-12"
                     />
 
                     <span
-                        className={`absolute bottom-0 right-0 h-3 w-3 rounded-full border-2 border-white ${selectedUser.chat.status === "online"
-                                ? "bg-green-500"
-                                : "bg-gray-400"
+                        className={`absolute bottom-0 right-0 h-3 w-3 rounded-full border-2 border-white ${onlineUser?.includes(selectedUser._id)
+                            ? "bg-green-500"
+                            : "bg-gray-400"
                             }`}
                     />
                 </div>
@@ -31,10 +31,7 @@ const ChatHeader = ({ selectedUser }) => {
                     </h2>
 
                     <p className="truncate text-sm text-gray-500">
-                        {selectedUser.chat.status === "online"
-                            ? "Online"
-                            : "Offline"}{" "}
-                        • {selectedUser.username}
+
                     </p>
                 </div>
             </Link>

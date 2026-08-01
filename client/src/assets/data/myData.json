@@ -1,52 +1,65 @@
 {
-    "id": "USR000001",
-    "username": "@rahuljiara",
-    "displayName": "Rahul Ji Ara",
-    "avatar": "https://i.pravatar.cc/300?img=12",
-    "role": "user",
-    "joinedAt": "2024-07-18T14:32:15Z",
-    "chat": {
-        "status": "online",
-        "isTyping": false,
-        "lastSeen": "2025-07-18T14:32:15Z",
-        "notifications": true,
-        "readReceipts": true,
-        "typingIndicator": true,
-        "showOnlineStatus": true,
-        "desktopNotifications": true,
-        "soundNotifications": true
+    "_id": {
+        "$oid": "6a66a8b4ea8a5b1c1a699847"
     },
-    "stats": {
-        "contacts": 248,
-        "groups": 12,
-        "sharedMedia": 432,
-        "starredMessages": 28
+    "displayName": "Santosh Sah",
+    "username": "santoshsah",
+    "password": "$2b$10$In74t36HzN./m/m0v5rH5ecpm/zQQn36uQs88qVGYtzAq/kTEbP5i",
+    "profilePic": "https://res.cloudinary.com/saint001/image/upload/v1785232800/SafeSay/default-profile.png",
+    "bio": "Hello! I'm Santosh. Welcome to my SafeSay profile.",
+    "settings": {
+        "account": {
+            "showProfilePhoto": true,
+            "showBio": true,
+            "allowUsernameSearch": true,
+            "allowUserIdSearch": true
+        },
+        "privacy": {
+            "autoDeleteChats": {
+                "enabled": false,
+                "duration": 24
+            },
+            "safeMode": true,
+            "hideOnlineStatus": false,
+            "hideTypingIndicator": false,
+            "hideReadReceipts": false,
+            "onlyAllowUserIdContacts": false,
+            "blockUnknownUsers": false
+        },
+        "security": {
+            "loginAlerts": true,
+            "appLock": false,
+            "autoLock": false,
+            "requirePinBeforeSending": false
+        },
+        "chat": {
+            "enterToSend": true,
+            "mediaAutoDownload": false,
+            "compressImages": true,
+            "linkPreview": true
+        },
+        "notifications": {
+            "desktop": true,
+            "push": true,
+            "sound": true,
+            "messagePreview": true
+        },
+        "appearance": {
+            "theme": "system",
+            "compactMode": false,
+            "animations": true
+        },
+        "storage": {
+            "saveMedia": true,
+            "autoDeleteCache": true,
+            "reduceDataUsage": false
+        }
     },
-    "privacy": {
-        "safeMode": true,
-        "hideOnlineStatus": false,
-        "hideReadReceipts": false,
-        "hideTypingIndicator": false,
-        "onlyAllowUserIdContacts": true,
-        "deleteInactiveSessions": true,
-        "autoDeleteDownloadedFiles": false
+    "createdAt": {
+        "$date": "2026-07-28T10:15:00.000Z"
     },
-    "notifications": {
-        "desktop": true,
-        "sound": true,
-        "messagePreview": true,
-        "mentionAlerts": true,
-        "groupNotifications": true,
-        "emailNotifications": false
+    "updatedAt": {
+        "$date": "2026-07-28T10:15:00.000Z"
     },
-    "security": {
-        "sessionTimeout": 15,
-        "twoFactorAuthentication": true,
-        "loginAlerts": true,
-        "activeDevices": 3,
-        "lastPasswordChanged": "2025-05-21"
-    },
-    "account": {
-        "accountStatus": "Active"
-    }
+    "__v": 0
 }
